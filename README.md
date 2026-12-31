@@ -38,4 +38,4 @@ This case study follows a **Secondary Strategic Analysis** methodology synthesiz
 ## Document Standards
 - **Typography & Layout:** Arial 12pt body styling, consistent section hierarchy, structured matrices, page numbering, and Table of Contents.
 - **Citations:** APA-style bibliography in alphabetical order with 0.5" hanging indents, `n.d.-a` / `n.d.-b` disambiguation, and a methodology note.
--
+
